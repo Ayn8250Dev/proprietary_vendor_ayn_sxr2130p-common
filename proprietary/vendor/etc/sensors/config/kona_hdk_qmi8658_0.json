@@ -137,13 +137,13 @@
     ".orient":{
       "owner": "qmi8658",
       "x":{ "type": "str", "ver": "0",
-        "data": "+x"
-      },
-      "y":{ "type": "str", "ver": "0",
         "data": "+y"
       },
+      "y":{ "type": "str", "ver": "0",
+        "data": "+x"
+      },
       "z":{ "type": "str", "ver": "0",
-        "data": "+z"
+        "data": "-z"
       }
     },
     ".gyro":{
